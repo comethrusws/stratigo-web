@@ -17,7 +17,7 @@ export function ContactSection() {
   const [isSubmitting, setIsSubmitting] = useState(false)
   const [submitSuccess, setSubmitSuccess] = useState(false)
 
-  const greetings = ["Hello", "Γειά σας", "Ciao", "Oté", "नमस्ते", "你好", "Guten Tag", "Bonjour", "Hola", "こんにちは"]
+  const greetings = ["Hello", "Ciao", "Oté", "नमस्ते", "你好", "Guten Tag", "Bonjour", "Hola", "こんにちは"]
 
   const serviceOptions = [
     "Strategic Business Development",
@@ -57,13 +57,20 @@ export function ContactSection() {
       ref={ref}
       className="flex h-screen w-screen shrink-0 snap-start flex-col justify-center px-4 pt-20 md:px-12 md:pt-0 lg:px-16"
     >
-      <div className="mb-8 overflow-hidden md:mb-12">
+      <div className="mb-8 overflow-hidden md:mb-12 opacity-40">
         <InfiniteMarquee
           items={greetings}
           speed={50}
           direction="left"
-          className="border-y border-foreground/10 py-3 font-sans text-5xl font-bold text-foreground md:py-4 md:text-7xl lg:text-8xl"
+          className="py-3 font-sans text-5xl font-bold text-foreground md:py-4 md:text-5xl lg:text-6xl"
         />
+        <InfiniteMarquee
+          items={greetings}
+          speed={50}
+          direction="right"
+          className="py-3 font-sans text-5xl font-bold text-foreground md:py-4 md:text-5xl lg:text-6xl"
+        />
+
       </div>
 
       <div className="mx-auto w-full max-w-7xl">
