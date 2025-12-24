@@ -83,12 +83,12 @@ export function ContactSection() {
       ref={ref}
       className="relative flex h-screen w-screen shrink-0 snap-start flex-col justify-center overflow-hidden px-4 pt-20 md:px-12 md:pt-0 lg:px-16"
     >
-      <div className="absolute left-0 top-1/4 -z-10 w-full opacity-40 mix-blend-overlay">
+      <div className="absolute left-0 top-1/8 -z-10 w-full opacity-40 mix-blend-overlay">
         <InfiniteMarquee
           items={greetings}
           speed={50}
           direction="left"
-          className="py-3 font-sans text-5xl font-bold text-foreground md:py-0 md:text-5xl lg:text-6xl"
+          className="py-4 font-sans text-5xl font-bold text-foreground md:py-0 md:text-5xl lg:text-6xl"
         />
         <InfiniteMarquee
           items={greetings}

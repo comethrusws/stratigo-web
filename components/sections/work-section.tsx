@@ -68,7 +68,7 @@ export function WorkSection() {
           ))}
         </div>
       </div>
-      <div className="pointer-events-none absolute mt-108 left-0 right-0 top-1/2 -translate-y-1/2 space-y-3 overflow-hidden opacity-30">
+      <div className="pointer-events-none absolute left-0 right-0 top-1/2 -translate-y-1/2 space-y-3 overflow-hidden opacity-30">
         <InfiniteMarquee
           items={topMarqueeItems}
           speed={30}
