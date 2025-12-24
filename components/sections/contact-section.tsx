@@ -131,7 +131,7 @@ export function ContactSection() {
                   <Mail className="h-3 w-3 text-foreground/60" />
                   <span className="font-mono text-xs text-foreground/60">Email</span>
                 </div>
-                <p className="text-base text-foreground md:text-lg">hello@stratigocollectives.com</p>
+                <p className="text-base text-foreground md:text-lg">info@stratigocollectives.com</p>
               </a>
 
               <div>
@@ -147,7 +147,7 @@ export function ContactSection() {
           <div className="flex flex-col justify-center">
             <form
               onSubmit={handleSubmit}
-              className={`space-y-6 rounded-3xl border border-white/10 bg-white/5 p-6 backdrop-blur-md transition-all duration-700 md:p-8 lg:p-10 ${isVisible ? "translate-x-0 opacity-100" : "translate-x-16 opacity-0"
+              className={`space-y-6 rounded-3xl border border-white/5 bg-white/25 p-6 backdrop-blur-xl transition-all duration-700 md:p-8 lg:p-10 ${isVisible ? "translate-x-0 opacity-100" : "translate-x-16 opacity-0"
                 }`}
               style={{ transitionDelay: "200ms" }}
             >
