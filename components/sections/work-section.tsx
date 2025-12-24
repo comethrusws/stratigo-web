@@ -68,18 +68,18 @@ export function WorkSection() {
           ))}
         </div>
       </div>
-      <div className="pointer-events-none absolute left-0 right-0 top-1/2 -translate-y-1/2 space-y-3 overflow-hidden opacity-30">
+      <div className="pointer-events-none absolute left-0 right-0 top-1/6 -translate-y-1/2 space-y-3 overflow-hidden opacity-10">
         <InfiniteMarquee
           items={topMarqueeItems}
           speed={30}
           direction="left"
-          className="font-sans text-2xl font-medium text-foreground md:text-3xl lg:text-4xl"
+          className="font-sans text-2xl font-medium text-foreground md:text-3xl lg:text-6xl"
         />
         <InfiniteMarquee
           items={bottomMarqueeItems}
           speed={35}
           direction="right"
-          className="font-sans text-2xl font-medium text-foreground md:text-3xl lg:text-4xl"
+          className="font-sans text-2xl font-medium text-foreground md:text-3xl lg:text-6xl"
         />
       </div>
 
