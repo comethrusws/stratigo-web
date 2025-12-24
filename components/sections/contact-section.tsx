@@ -62,13 +62,13 @@ export function ContactSection() {
           items={greetings}
           speed={50}
           direction="left"
-          className="py-3 font-sans text-5xl font-bold text-foreground md:py-4 md:text-5xl lg:text-6xl"
+          className="py-3 font-sans text-5xl font-bold text-foreground md:py-0md:text-5xl lg:text-6xl"
         />
         <InfiniteMarquee
           items={greetings}
           speed={50}
           direction="right"
-          className="py-3 font-sans text-5xl font-bold text-foreground md:py-4 md:text-5xl lg:text-6xl"
+          className="py-3 font-sans text-5xl font-bold text-foreground md:py-0 md:text-5xl lg:text-6xl"
         />
 
       </div>
