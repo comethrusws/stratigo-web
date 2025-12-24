@@ -6,7 +6,7 @@ import { MagneticButton } from "@/components/magnetic-button"
 import { ArrowUpRight } from "lucide-react"
 
 export function VerticalFooter() {
-  const { ref, isInView } = useReveal()
+  const { ref, isVisible } = useReveal()
   const currentYear = new Date().getFullYear()
 
   const containerVariants = {
@@ -27,7 +27,7 @@ export function VerticalFooter() {
       y: 0,
       transition: {
         duration: 0.8,
-        ease: [0.22, 1, 0.36, 1],
+        ease: [0.22, 1, 0.36, 1] as const,
       },
     },
   }
@@ -39,7 +39,7 @@ export function VerticalFooter() {
       y: 0,
       transition: {
         duration: 1.2,
-        ease: [0.22, 1, 0.36, 1],
+        ease: [0.22, 1, 0.36, 1] as const,
       },
     },
   }
@@ -52,7 +52,7 @@ export function VerticalFooter() {
       <motion.div
         variants={containerVariants}
         initial="hidden"
-        animate={isInView ? "visible" : "hidden"}
+        animate={isVisible ? "visible" : "hidden"}
         className="flex flex-col gap-12"
       >
         {/* Main CTA */}
@@ -132,7 +132,7 @@ export function VerticalFooter() {
       <motion.div
         variants={itemVariants}
         initial="hidden"
-        animate={isInView ? "visible" : "hidden"}
+        animate={isVisible ? "visible" : "hidden"}
         className="flex flex-col items-start justify-between gap-4 border-t border-foreground/10 pt-8 md:flex-row md:items-center"
       >
         <div className="flex items-center gap-3">

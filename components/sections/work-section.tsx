@@ -27,25 +27,11 @@ export function WorkSection() {
   return (
     <section
       ref={ref}
-      className="relative flex h-screen w-screen shrink-0 snap-start flex-col justify-center px-6 pt-20 md:px-12 md:pt-0 lg:px-16"
+      className="relative flex h-screen w-screen shrink-0 snap-start flex-col justify-center px-6 pt-10 md:px-12 md:pt-0 lg:px-16"
     >
-      <div className="pointer-events-none absolute left-0 right-0 top-1/2 -translate-y-1/2 space-y-3 overflow-hidden opacity-10">
-        <InfiniteMarquee
-          items={topMarqueeItems}
-          speed={30}
-          direction="left"
-          className="font-sans text-4xl font-light text-foreground md:text-5xl lg:text-6xl"
-        />
-        <InfiniteMarquee
-          items={bottomMarqueeItems}
-          speed={35}
-          direction="right"
-          className="font-sans text-4xl font-light text-foreground md:text-5xl lg:text-6xl"
-        />
-      </div>
 
       <div className="relative z-10 mx-auto w-full max-w-7xl">
-        <div className="mb-16 space-y-6 overflow-hidden md:mb-20"></div>
+        <div className="mb-12 space-y-6 overflow-hidden md:mb-20"></div>
 
         <div className="mb-12 transition-all duration-700 md:mb-16">
           <h2 className="mb-2 font-sans text-5xl font-light tracking-tight text-foreground md:text-6xl lg:text-7xl">
@@ -82,6 +68,21 @@ export function WorkSection() {
           ))}
         </div>
       </div>
+      <div className="pointer-events-none absolute mt-108 left-0 right-0 top-1/2 -translate-y-1/2 space-y-3 overflow-hidden opacity-30">
+        <InfiniteMarquee
+          items={topMarqueeItems}
+          speed={30}
+          direction="left"
+          className="font-sans text-2xl font-medium text-foreground md:text-3xl lg:text-4xl"
+        />
+        <InfiniteMarquee
+          items={bottomMarqueeItems}
+          speed={35}
+          direction="right"
+          className="font-sans text-2xl font-medium text-foreground md:text-3xl lg:text-4xl"
+        />
+      </div>
+
     </section>
   )
 }

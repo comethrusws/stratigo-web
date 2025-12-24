@@ -11,7 +11,7 @@ interface InfiniteMarqueeProps {
 
 export function InfiniteMarquee({ items, speed = 50, direction = "left", className = "" }: InfiniteMarqueeProps) {
   const containerRef = useRef<HTMLDivElement>(null)
-  const animationRef = useRef<number>()
+  const animationRef = useRef<number | null>(null)
   const positionRef = useRef(0)
 
   useEffect(() => {

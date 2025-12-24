@@ -9,6 +9,7 @@ interface MagneticButtonProps {
   variant?: "primary" | "secondary" | "ghost"
   size?: "default" | "lg"
   onClick?: () => void
+  disabled?: boolean
 }
 
 export function MagneticButton({
@@ -17,10 +18,11 @@ export function MagneticButton({
   variant = "primary",
   size = "default",
   onClick,
+  disabled,
 }: MagneticButtonProps) {
   const ref = useRef<HTMLButtonElement>(null)
   const positionRef = useRef({ x: 0, y: 0 })
-  const rafRef = useRef<number>()
+  const rafRef = useRef<number | null>(null)
 
   const handleMouseMove = (e: React.MouseEvent<HTMLButtonElement>) => {
     if (!ref.current) return
@@ -75,6 +77,7 @@ export function MagneticButton({
         ${sizes[size]}
         ${className}
       `}
+      disabled={disabled}
       style={{
         transform: "translate3d(0px, 0px, 0)",
         contain: "layout style paint",
