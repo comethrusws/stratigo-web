@@ -223,10 +223,10 @@ export default function Home() {
           onClick={() => scrollToSection(0)}
           className="flex items-center gap-3 transition-transform hover:scale-105"
         >
-          <div className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-lg transition-all duration-300 hover:scale-110 hover:bg-foreground/25">
-            <img src="/stratigo-logo.webp" alt="Stratigo Collectives" className="h-7 w-7 object-contain" />
+          <div className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-full transition-all duration-300 hover:scale-110 hover:bg-foreground/25">
+            <img src="/logo.png" alt="Stratigo Collectives" className="h-12 w-12 rounded-full object-contain invert" />
           </div>
-          <span className="font-sans text-xl font-semibold tracking-tight text-foreground">Stratigo Collectives</span>
+          <span className="font-sans text-3xl font-semibold tracking-tight text-foreground">Stratigo.</span>
         </button>
 
         <div className="hidden items-center gap-8 md:flex">
@@ -266,7 +266,7 @@ export default function Home() {
             </div>
             <h1 className="mb-6 animate-in fade-in slide-in-from-bottom-8 font-sans text-6xl font-light leading-[1.1] tracking-tight text-foreground duration-1000 md:text-7xl lg:text-8xl">
               <span className="text-balance">
-                We Don't Just Build Brands.
+                We Don&apos;t Just Build Brands.
                 <br />
                 We Engineer Growth.
               </span>
